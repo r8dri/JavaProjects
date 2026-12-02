@@ -46,4 +46,15 @@ public class Empleado {
         return "Id empleado: " + this.idEmpleado + " Nombre: " + this.nombre
         + " Edad: " + this.edad + " Ciudad: " + this.ciudad;
     }
+
+    @Override
+    public String toString() {
+        final StringBuilder sb = new StringBuilder("Empleado{");
+        sb.append("nombre='").append(nombre).append('\'');
+        sb.append(", idEmpleado=").append(idEmpleado);
+        sb.append(", edad=").append(edad);
+        sb.append(", ciudad='").append(ciudad).append('\'');
+        sb.append('}');
+        return sb.toString();
+    }
 }
