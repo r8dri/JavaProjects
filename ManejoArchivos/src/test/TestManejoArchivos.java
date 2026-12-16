@@ -7,6 +7,9 @@ public class TestManejoArchivos {
         var nombreArchivo = "Prueba.txt";
 //        crearArchivo(nombreArchivo);
 
-        escribirArchivo(nombreArchivo, "Hola gatito Eugenio");
+        /*anexarArchivo(nombreArchivo, "Hola gatito Eugenio");
+        anexarArchivo(nombreArchivo, "Eres un gordito");*/
+
+        leerArchivo(nombreArchivo);
     }
 }
