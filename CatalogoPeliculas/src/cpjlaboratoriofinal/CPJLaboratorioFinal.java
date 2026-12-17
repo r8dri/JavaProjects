@@ -8,7 +8,7 @@ import java.util.Scanner;
 public class CPJLaboratorioFinal {
     static void main(String[] args) {
         int opcion = -1;
-        var entrada = new Scanner(System.in);
+        var scanner = new Scanner(System.in);
         ICatalogoPeliculas catalogo = new CatalogoPeliculasImpl();
 
         while(opcion != 0) {
@@ -17,23 +17,29 @@ public class CPJLaboratorioFinal {
                 + "2.-Agregar pelicula\n"
                 + "3.-Listar Peliculas\n"
                 + "4.-Buscar Pelicula\n"
-                + "0.-Salir");
-            opcion = Integer.parseInt(entrada.nextLine());
+                + "0.-Salir\n"
+                + "Elige una opcion: ");
+            opcion = Integer.parseInt(scanner.nextLine());
 
             switch (opcion) {
                 case 1:
                     catalogo.iniciarCatalogoPeliculas();
                     break;
                 case 2:
-                    catalogo.agregarPelicula();
+                    System.out.println("Introduce el nombre de la Pelicula");
+                    var nombrePelicula = scanner.nextLine();
+                    catalogo.agregarPelicula(nombrePelicula);
                     break;
                 case 3:
                     catalogo.listarPeliculas();
                     break;
                 case 4:
-                    catalogo.buscarPelicula();
+                    System.out.println("Introduce el nombre de la Pelicula a buscar");
+                    var buscar = scanner.nextLine();
+                    catalogo.buscarPelicula(buscar);
                     break;
                 case 0:
+                    System.out.println("Hasta pronto!");
                     break;
                 default:
                     System.out.println("Opcion no encontrada");
